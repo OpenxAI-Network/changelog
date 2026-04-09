@@ -1,31 +1,32 @@
 <template>
-  <main class="min-h-screen relative">
+  <main class="min-h-screen relative dark:bg-slate-950 dark:text-slate-100">
     <hero />
     <github />
+    <theme-toggle />
     <section
       class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 overflow-hidden flex flex-col gap-6"
     >
-      <div class="w-full flex bg-gray-200 h-10 rounded">
+      <div class="w-full flex bg-gray-200 dark:bg-slate-800 h-10 rounded">
         <a
           href="/"
-          class="grow flex place-items-center place-content-center text-base rounded-l sm:text-lg text-white bg-black/40 hover:bg-black/45 border-b-2 border-black"
+          class="grow flex place-items-center place-content-center text-base rounded-l sm:text-lg text-white bg-black/40 hover:bg-black/45 border-b-2 border-black dark:border-slate-400"
           ><span>Released</span></a
         >
         <a
           href="/planned"
-          class="grow flex place-items-center place-content-center text-base rounded-r sm:text-lg hover:bg-black/5"
+          class="grow flex place-items-center place-content-center text-base rounded-r sm:text-lg hover:bg-black/5 dark:text-slate-300 dark:hover:bg-white/5"
           ><span>In Progress</span></a
         >
       </div>
       <div class="w-full flex place-content-center gap-8 sm:gap-16">
         <a
           href="/"
-          class="flex px-1 place-items-center place-content-center text-sm sm:text-base"
+          class="flex px-1 place-items-center place-content-center text-sm sm:text-base dark:text-slate-300"
           ><span>All</span></a
         >
         <a
           href="/general"
-          class="flex px-1 gap-2 place-items-center place-content-center text-sm sm:text-base"
+          class="flex px-1 gap-2 place-items-center place-content-center text-sm sm:text-base dark:text-slate-300 dark:stroke-slate-300 dark:fill-slate-300"
           ><svg class="h-6" viewBox="4 14 58 34">
             <circle cx="31.89" cy="22.71" r="5.57" />
             <path
@@ -43,7 +44,7 @@
         >
         <a
           href="/engineering"
-          class="flex px-1 gap-2 place-items-center place-content-center text-sm sm:text-base text-blue-600 border-b-2 border-blue-600 stroke-blue-600 fill-blue-600"
+          class="flex px-1 gap-2 place-items-center place-content-center text-sm sm:text-base text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 dark:border-blue-400 stroke-blue-600 dark:stroke-blue-400 fill-blue-600 dark:fill-blue-400"
           ><svg class="h-7" viewBox="0 0 95.348 95.347">
             <g>
               <g>
@@ -106,6 +107,7 @@
 
 <script setup>
 import seoConfig from "../seoConfig/index";
+useTheme();
 useHead({
   title: seoConfig.title,
   meta: [

@@ -1,19 +1,20 @@
 <template>
-  <main class="min-h-screen relative">
+  <main class="min-h-screen relative dark:bg-slate-950 dark:text-slate-100">
     <hero />
     <github />
+    <theme-toggle />
     <section
       class="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 overflow-hidden flex flex-col gap-6"
     >
-      <div class="w-full flex bg-gray-200 h-10 rounded">
+      <div class="w-full flex bg-gray-200 dark:bg-slate-800 h-10 rounded">
         <a
           href="/"
-          class="grow flex place-items-center place-content-center text-base rounded-l sm:text-lg hover:bg-black/5"
+          class="grow flex place-items-center place-content-center text-base rounded-l sm:text-lg hover:bg-black/5 dark:text-slate-300 dark:hover:bg-white/5"
           ><span>Released</span></a
         >
         <a
           href="/planned"
-          class="grow flex place-items-center place-content-center text-base rounded-r sm:text-lg text-white bg-black/40 hover:bg-black/45 border-b-2 border-black"
+          class="grow flex place-items-center place-content-center text-base rounded-r sm:text-lg text-white bg-black/40 hover:bg-black/45 border-b-2 border-black dark:border-slate-400"
           ><span>In Progress</span></a
         >
       </div>
@@ -26,6 +27,7 @@
 
 <script setup>
 import seoConfig from "../seoConfig/index";
+useTheme();
 useHead({
   title: seoConfig.title,
   meta: [
