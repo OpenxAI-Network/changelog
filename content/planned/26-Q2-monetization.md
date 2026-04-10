@@ -1,7 +1,7 @@
 ---
 title: Xnode Monetization
-date: Q2 2026
-order: 26-05-04
+date: Q4 2026
+order: 26-10-04
 type: engineering
 ---
 

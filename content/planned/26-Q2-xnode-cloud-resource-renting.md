@@ -1,7 +1,7 @@
 ---
 title: Xnode Cloud — Resource Renting
-date: Q2 2026
-order: 26-05-01
+date: Q4 2026
+order: 26-10-01
 type: engineering
 ---
 

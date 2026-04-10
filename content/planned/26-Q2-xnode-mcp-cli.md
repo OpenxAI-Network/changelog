@@ -1,7 +1,7 @@
 ---
 title: Xnode MCP Server & CLI Tooling
-date: Q2 2026
-order: 26-05-03
+date: Q3 2026
+order: 26-07-03
 type: engineering
 ---
 

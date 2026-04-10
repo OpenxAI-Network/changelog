@@ -1,5 +1,5 @@
 ---
-title: OpenxAI Studio v10 Launch
+title: OpenxAI Studio v10 — Full Launch
 date: Q3 2026
 order: 26-07-02
 type: general

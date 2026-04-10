@@ -1,6 +1,6 @@
 ---
 title: “Deploy & Share to Base” pipeline (Frames + Feed)
-date: September (Week 2)
+date: September 12, 2025
 order: 25-09-12
 type: engineering
 ---

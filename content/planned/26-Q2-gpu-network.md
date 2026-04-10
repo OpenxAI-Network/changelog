@@ -1,7 +1,7 @@
 ---
 title: GPU Network
-date: Q2 2026
-order: 26-05-02
+date: Q4 2026
+order: 26-10-02
 type: engineering
 ---
 

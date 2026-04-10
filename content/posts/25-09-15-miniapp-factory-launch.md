@@ -1,7 +1,7 @@
 ---
-title: Mini App Factory GA
-date: Q3 2026
-order: 26-07-01
+title: Mini App Factory — Public Launch
+date: September 15, 2025
+order: 25-09-15
 type: engineering
 ---
 
